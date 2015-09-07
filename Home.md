@@ -7,6 +7,7 @@ The main purpose of this wiki is to give information about how to add problems t
 * [[Markdown Format for CSPLib]]
 * [[How to build CSPlib on your own machine]]
 * [[How to get a problem number for a new CSPLib problem]]
+* [[Adding to CSPLib]] - generic page with links to lots of others mentioned here
 * [[How to add a problem to CSPLib via pull request]]
 * [[How to add a problem to CSPLib via raising an issue]]
 * [[How to add a problem to CSPLib via WIki]], i.e. would it make sense to let people write what they want on the wiki and when it's ready it can be added to csplib?
